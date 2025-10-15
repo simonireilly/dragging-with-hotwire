@@ -1,5 +1,9 @@
 // Entry point for the build script in your package.json
-import "@hotwired/turbo-rails"
-import "./controllers"
-import "./config"
-import "./channels"
+import "@hotwired/turbo-rails";
+import "./channels";
+import "./config";
+import "./controllers";
+
+(() => {
+  console.info("application.js loaded");
+})();
